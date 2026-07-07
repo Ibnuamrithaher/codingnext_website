@@ -1,0 +1,106 @@
+/* Basic style for the whole page (body) */
+body {
+    background-color: lightblue; /* Light blue background color */
+    font-family: 'Comic Sans MS', cursive, Arial, sans-serif; /* Fun comic font */
+    text-align: center; /* Put all text in the middle */
+    margin: 20px;
+}
+
+/* Style for the top part (header) */
+header {
+    background-color: gold;
+    padding: 20px;
+    border-radius: 20px; /* Make the corners round */
+    border: 5px solid red; /* Thick red border like a comic book */
+}
+
+/* Style for the biggest text (Heading 1) */
+h1 {
+    color: darkblue; /* Dark blue text */
+    font-size: 45px; /* Huge text size */
+}
+
+/* Style for the colorful boxes (class) */
+.color-box {
+    background-color: yellow;
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 15px;
+    border: 4px dashed green; /* Green dashed border */
+}
+
+/* Style for images (img) */
+img {
+    border: 6px solid red; /* Red border */
+    border-radius: 50%; /* Make the image a perfect circle */
+    background-color: white;
+}
+
+/* Style for lists (ul and li) */
+ul {
+    list-style-type: none; /* Remove default black dots */
+    padding: 0;
+}
+
+li {
+    background-color: cyan; /* Cyan background for each item */
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold; /* Make the text bold */
+    border: 2px solid darkblue; /* Add border to list items */
+}
+
+/* Style for the bottom part (footer) */
+footer {
+    margin-top: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    color: darkblue; /* Dark blue text */
+}
+
+/* Style for our JavaScript button */
+#magic-button {
+    background-color: white;
+    color: red;
+    padding: 10px 20px;
+    font-size: 20px;
+    border: 4px solid red;
+    border-radius: 10px;
+    cursor: pointer; /* Change mouse to a hand when pointing */
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+#magic-button:hover {
+    background-color: yellow; /* Change color when mouse is over it */
+}
+
+/* Style for the new buttons */
+#name-button {
+    background-color: white;
+    color: darkblue;
+    padding: 10px 20px;
+    font-size: 20px;
+    border: 4px solid darkblue;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-left: 5px;
+}
+
+#name-button:hover {
+    background-color: cyan;
+}
+
+/* Flying Hero Animation */
+#flying-hero {
+    position: fixed;
+    bottom: 20px;
+    left: -100px; /* Start outside the screen */
+    font-size: 60px;
+    transition: left 2s linear; /* Makes it fly smoothly */
+    z-index: 1000;
+}
